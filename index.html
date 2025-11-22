@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TechVision Studio</title>
+</head>
+<body>
+
+<header>
+    <h1>TechVision Studio</h1>
+</header>
+
+<nav class="navegacion">
+    <a href="#" onclick="mostrar('inicio')">Inicio</a>
+    <a href="#" onclick="mostrar('equipo')">Equipo</a>
+    <a href="#" onclick="mostrar('contacto')">Contacto</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio" style="display:block">
+    <main>
+        <h2>Inicio</h2>
+        
+        <p>Somos una empresa de <strong>desarrollo web</strong> con <em>experiencia</em>.</p>
+
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=200&fit=crop" alt="Equipo" width="400">
+        
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop" alt="Diseño de sitios web" width="400">
+
+        <h3>Servicios</h3>
+
+        <article class="caja">
+            <p><strong>Diseño Web</strong> - Sitios modernos</p>
+        </article>
+
+        <article class="caja">
+            <p><strong>Desarrollo</strong> - Páginas funcionales</p>
+        </article>
+
+        <h3>Ventajas</h3>
+        <ul>
+            <li>Experiencia</li>
+            <li>Calidad</li>
+            <li>Soporte</li>
+        </ul>
+
+        <video width="400" controls>
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.webm" type="video/webm">
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.ogg" type="video/ogg">
+            Tu navegador no soporta video.
+        </video>
+    </main>
+</section>
+
+<!-- EQUIPO -->
+<section id="equipo" style="display:none">
+    <h2>Equipo</h2>
+
+    <article class="caja">
+        <h3>Carlos Martínez</h3>
+        <p>CEO</p>
+    </article>
+
+    <article class="caja">
+        <h3>Ana García</h3>
+        <p>Diseñadora</p>
+    </article>
+
+    <article class="caja">
+        <h3>Miguel Rodríguez</h3>
+        <p>Desarrollador</p>
+    </article>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" style="display:none">
+    <h2>Contacto</h2>
+
+    <form onsubmit="enviar(event)">
+        <p><label>Nombre *</label><br>
+        <input type="text" required></p>
+
+        <p><label>Email *</label><br>
+        <input type="email" required></p>
+
+        <p><label>Teléfono</label><br>
+        <input type="tel"></p>
+
+        <p><label>Servicio *</label><br>
+        <select required>
+            <option value="">Selecciona</option>
+            <option>Diseño Web</option>
+            <option>Desarrollo</option>
+        </select></p>
+
+        <p><label>Mensaje *</label><br>
+        <textarea rows="3" required></textarea></p>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p><a href="#" onclick="mostrar('inicio')" style="color:white">Inicio</a> | <a href="#" onclick="mostrar('equipo')" style="color:white">Equipo</a></p>
+    <p><a href="https://www.w3.org" target="_blank" style="color:lightblue">W3C</a> | <a href="https://developer.mozilla.org" target="_blank" style="color:lightblue">MDN</a></p>
+    <p>TechVision 2024</p>
+</footer>
+
+<script>
+    function mostrar(id) {
+        document.getElementById('inicio').style.display = 'none';
+        document.getElementById('equipo').style.display = 'none';
+        document.getElementById('contacto').style.display = 'none';
+        document.getElementById(id).style.display = 'block';
+    }
+    
+    function enviar(e) {
+        e.preventDefault();
+        alert('Mensaje enviado');
+        e.target.reset();
+    }
+</script>
+
+</body>
+</html>
+
